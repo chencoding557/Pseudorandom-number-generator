@@ -1,3 +1,5 @@
+#AUTHOR: Yichen Zhao
+
 from random import randint
 pulls = 0
 total_sixes = 0
